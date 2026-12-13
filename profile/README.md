@@ -25,7 +25,7 @@ Sociedad por acciones que vende desarrollo web a PyMEs: catálogo, cotización c
 - **Agendamiento online** — calendario y recordatorios automáticos
 - **Pentesting y hackeo ético** — auditorías de seguridad antes que los atacantes
 
-Entrega típica: **5–10 días hábiles**. Cotiza en <24h hábiles: [www.dozelix.cl/servicios](https://www.dozelix.cl/servicios)
+Entrega típica: **5–10 días hábiles** · Cotiza en <24h hábiles.
 
 ---
 
@@ -63,6 +63,6 @@ Entrega típica: **5–10 días hábiles**. Cotiza en <24h hábiles: [www.dozeli
 
 <div align="center">
 
-**dozelix Services** · Concepción, Chile · [www.dozelix.cl](https://www.dozelix.cl)
+**dozelix Services** · Concepción, Chile
 
 </div>
