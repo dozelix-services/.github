@@ -63,6 +63,6 @@ Entrega típica: **5–10 días hábiles**. Cotiza en <24h hábiles: [www.dozeli
 
 <div align="center">
 
-**dozelix Services** · Concepción, Chile · [www.dozelix.cl](https://www.dozelix.cl) · [contacto@dozelix.cl](mailto:contacto@dozelix.cl)
+**dozelix Services** · Concepción, Chile · [www.dozelix.cl](https://www.dozelix.cl)
 
 </div>
